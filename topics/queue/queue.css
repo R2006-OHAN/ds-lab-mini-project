@@ -1,0 +1,31 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #eff6ff;
+    padding: 30px;
+}
+input, button {
+    padding: 12px;
+    margin: 6px;
+}
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#queue {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+.queue-item {
+    background: #7c3aed;
+    color: white;
+    padding: 20px;
+    margin: 5px;
+    border-radius: 6px;
+}

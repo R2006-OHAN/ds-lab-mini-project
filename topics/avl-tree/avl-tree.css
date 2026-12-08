@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #ecfeff;
+    padding: 25px;
+}
+input, button {
+    padding: 12px;
+    margin: 6px;
+}
+button {
+    background: #0891b2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0e7490;
+}
+#tree {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px;
+}
+.tree-node {
+    background: #0891b2;
+    color: white;
+    padding: 16px;
+    border-radius: 50%;
+    min-width: 20px;
+}

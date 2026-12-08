@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f0fdf4;
+    padding: 30px;
+}
+input, button {
+    padding: 12px;
+    margin: 6px;
+}
+button {
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px;
+}
+.node {
+    background: #16a34a;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+.arrow {
+    font-size: 22px;
+}
